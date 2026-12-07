@@ -26,5 +26,5 @@ Want all 33 Ondara themes? See
 ## License
 
 GPL-2.0-or-later. Built from
-[ondara-themes](https://github.com/tmac2k/ondara-themes) 0.5.0,
+[ondara-themes](https://github.com/tmac2k/ondara-themes) 0.6.0,
 which credits the authors of the palettes it adapts.
